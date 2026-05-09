@@ -1,0 +1,23 @@
+# per-run artifacts
+work/input/*
+work/extracted/
+work/intermediate/
+work/translated_assets/
+work/output/
+!work/.gitkeep
+
+# python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# os
+.DS_Store
+
+# editor
+.vscode/
+.idea/
+
+# claude local settings (kept out of public repo)
+.claude/settings.local.json
